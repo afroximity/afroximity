@@ -1,16 +1,16 @@
-## Hi there 👋
+### Oğuzhan Eren
 
-<!--
-**afroximity/afroximity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer in Ankara, working mostly on backend and infrastructure.
 
-Here are some ideas to get you started:
+At work I build a restaurant management platform used by 300+ venues: Go services, a Vue.js frontend and the deployment pipeline behind them. Before that I worked on a SaaS form builder with React and Node.js, and built a Python RAG assistant for an AI reporting product.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Projects
+
+- [neith](https://github.com/afroximity/neith): self-hosted ambient intelligence runtime with physical instrument adapters. Rust.
+- [ottoman-atlas](https://github.com/afroximity/ottoman-atlas): Ottoman territory by year, 1299–1922, on a WebGL map. TypeScript, MapLibre. [Live](https://afroximity.github.io/ottoman-atlas/)
+- [yescord](https://github.com/afroximity/yescord): tray-controlled DPI bypass bundle for Windows. Go.
+- [gebert](https://github.com/afroximity/gebert): process killer for macOS and Linux in a single bash file.
+- [snatcher-cli](https://github.com/afroximity/snatcher-cli): recovers source code from production sourcemaps. Node.js.
+- [barajs](https://github.com/afroximity/barajs): live Ankara reservoir levels as a pixel-art scene. React. [Live](https://barajs.vercel.app)
+
+[LinkedIn](https://www.linkedin.com/in/erenoguzhan/)
